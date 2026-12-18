@@ -194,9 +194,6 @@ export default function ExploreInsights() {
     <section className="relative py-24 lg:py-32 bg-navy-50/40">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div className="grid items-center gap-12 lg:gap-16 lg:grid-cols-2">
-          <Reveal delay={2} className="lg:order-2">
-            <InsightsVisual />
-          </Reveal>
           <div className="lg:order-1">
             <Reveal>
               <span className="text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">
@@ -234,6 +231,9 @@ export default function ExploreInsights() {
               </Link>
             </Reveal>
           </div>
+          <Reveal delay={2} className="lg:order-2">
+            <InsightsVisual />
+          </Reveal>
         </div>
       </div>
     </section>
