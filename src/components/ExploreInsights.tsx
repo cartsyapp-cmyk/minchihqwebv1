@@ -1,16 +1,15 @@
-import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   ArrowDownRight,
   ArrowUpRight,
-  Sparkles,
   TrendingUp,
   TriangleAlert,
 } from 'lucide-react';
 import Reveal from './Reveal';
 import useInView from '../lib/useInView';
 import useCountUp from '../lib/useCountUp';
+import useReplayCycle from '../lib/useReplayCycle';
 
 const areaRows = [
   { name: 'Restaurant', value: 'LKR 486,000', change: '+12.4%', up: true, width: '92%' },
@@ -169,14 +168,7 @@ function PanelContent({ inView }: { inView: boolean }) {
 
 function InsightsVisual() {
   const { ref, inView } = useInView<HTMLDivElement>(0.25);
-  const [cycle, setCycle] = useState(0);
-
-  useEffect(() => {
-    if (!inView) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const id = setInterval(() => setCycle((c) => c + 1), REPLAY_MS);
-    return () => clearInterval(id);
-  }, [inView]);
+  const cycle = useReplayCycle(inView, REPLAY_MS);
 
   return (
     <div
