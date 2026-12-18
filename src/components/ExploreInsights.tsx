@@ -52,7 +52,7 @@ function PanelContent({ inView }: { inView: boolean }) {
       </div>
 
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
-        <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
+        <div className={`rounded-2xl bg-white/[0.04] border border-white/10 p-4 ${inView ? 'animate-chat-in' : 'opacity-0'}`}>
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-navy-200">
             Income
           </p>
@@ -64,7 +64,7 @@ function PanelContent({ inView }: { inView: boolean }) {
             </span>
           </p>
         </div>
-        <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
+        <div className={`rounded-2xl bg-white/[0.04] border border-white/10 p-4 ${inView ? 'animate-chat-in' : 'opacity-0'}`} style={{ animationDelay: '150ms' }}>
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-navy-200">
             Expenses
           </p>
@@ -78,7 +78,7 @@ function PanelContent({ inView }: { inView: boolean }) {
         </div>
       </div>
 
-      <div className="mt-6 rounded-2xl bg-white/[0.04] border border-white/10 p-4">
+      <div className={`mt-6 rounded-2xl bg-white/[0.04] border border-white/10 p-4 ${inView ? 'animate-chat-in' : 'opacity-0'}`} style={{ animationDelay: '300ms' }}>
         <div className="flex items-center justify-between">
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-navy-200">
             Income vs expenses · last 6 months
@@ -140,7 +140,7 @@ function PanelContent({ inView }: { inView: boolean }) {
       </div>
 
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
-        <div className="flex items-start gap-3 rounded-2xl bg-brand-orange/10 border border-brand-orange/25 p-4 transition-transform duration-500 hover:-translate-y-0.5">
+        <div className={`flex items-start gap-3 rounded-2xl bg-brand-orange/10 border border-brand-orange/25 p-4 transition-transform duration-500 hover:-translate-y-0.5 ${inView ? 'animate-chat-in' : 'opacity-0'}`} style={{ animationDelay: '400ms' }}>
           <TriangleAlert className="mt-0.5 h-4 w-4 shrink-0 text-brand-yellow animate-pulse-soft" />
           <div>
             <p className="text-xs font-semibold text-white">Villa income is trending down</p>
@@ -149,7 +149,7 @@ function PanelContent({ inView }: { inView: boolean }) {
             </p>
           </div>
         </div>
-        <div className="flex items-start gap-3 rounded-2xl bg-white/[0.04] border border-white/10 p-4 transition-transform duration-500 hover:-translate-y-0.5">
+        <div className={`flex items-start gap-3 rounded-2xl bg-white/[0.04] border border-white/10 p-4 transition-transform duration-500 hover:-translate-y-0.5 ${inView ? 'animate-chat-in' : 'opacity-0'}`} style={{ animationDelay: '550ms' }}>
           <TrendingUp className="mt-0.5 h-4 w-4 shrink-0 text-brand-yellow" />
           <div>
             <p className="text-xs font-semibold text-white">January is your strongest month</p>
