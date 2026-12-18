@@ -196,7 +196,7 @@ export default function Home() {
               <Reveal delay={3}>
                 <div className="mt-8 grid max-w-xl gap-3 sm:grid-cols-2">
                   {[
-                    { number: '01', title: 'Upload Documents', body: 'Share invoices, receipts, statements and other business documents.' },
+                    { number: '01', title: 'Collect Documents', body: 'Share invoices, receipts, statements and other business documents.' },
                     { number: '02', title: 'Check Accounts', body: 'Stay informed about your accounts and financial position.' },
                     { number: '03', title: 'Explore Insights', body: 'Understand performance, trends and opportunities.' },
                     { number: '04', title: 'Ask Minchi', body: 'Get meaningful answers about your business.' },
